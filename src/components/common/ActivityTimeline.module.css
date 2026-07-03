@@ -1,0 +1,65 @@
+.timelineCard {
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+}
+
+.header h2 {
+  margin: 0;
+  color: #273B80;
+}
+
+.timeline {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 18px;
+  position: relative;
+}
+
+.timelineItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 30px;
+  width: 2px;
+  height: calc(100% + 10px);
+  background: #E5E7EB;
+}
+
+.dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background:
+   linear-gradient(
+  135deg,
+  #4257B2,
+  #5B6ED6
+);
+
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.content h3 {
+  margin: 0;
+  color: #273B80;
+}
+
+.content p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.content span {
+  font-size: 13px;
+  color: gray;
+}

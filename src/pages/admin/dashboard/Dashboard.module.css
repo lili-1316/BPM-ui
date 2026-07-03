@@ -1,0 +1,131 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.headerSection h1 {
+  margin: 0;
+  color: #273b80;
+  font-size: 32px;
+}
+
+.headerSection p {
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 34px;
+  color: #273b80;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.growth {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.notificationSection {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.notificationSection h2 {
+  margin-bottom: 20px;
+  color: #273B80;
+}
+
+.activityItem {
+  padding: 16px;
+  border-radius: 14px;
+  background: #F5F7FB;
+  margin-bottom: 12px;
+}
+
+.sprintSection {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.sprintTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sprintTop span {
+  background: rgba(58,79,163,0.1);
+  color: #3A4FA3;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.progressBar {
+  width: 100%;
+  height: 12px;
+  background: #E5E7EB;
+  border-radius: 30px;
+  margin: 25px 0;
+  overflow: hidden;
+}
+
+.progress {
+  width: 72%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #3A4FA3,
+    #7B4D9E
+  );
+}
+
+.sprintStats {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sprintStats h3 {
+  margin: 0;
+  color: #273B80;
+}
+
+.sprintStats p {
+  color: gray;
+  margin-top: 6px;
+}

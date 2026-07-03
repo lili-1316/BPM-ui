@@ -1,0 +1,263 @@
+.page {
+  display: flex;
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topSection h1 {
+  font-size: 34px;
+
+  color: var(--text-primary);
+}
+
+.topSection p {
+  margin-top: 8px;
+
+  color: var(--text-secondary);
+}
+
+.addBtn {
+  border: none;
+
+  background: linear-gradient(
+    135deg,
+      #250689,
+      #542fb9
+  );
+
+  color: white;
+
+  padding: 14px 22px;
+
+  border-radius: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+
+  gap: 16px;
+}
+
+.searchBox {
+  flex: 1;
+
+  background: var(--card-bg);
+
+  border-radius: 18px;
+
+  padding: 14px 18px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.searchBox input {
+  border: none;
+
+  background: transparent;
+
+  width: 100%;
+
+  outline: none;
+
+  color: var(--text-primary);
+}
+
+.filters select {
+  border: none;
+
+  background: var(--card-bg);
+
+  padding: 14px 18px;
+
+  border-radius: 16px;
+
+  min-width: 180px;
+
+  color: var(--text-primary);
+}
+
+.tableCard {
+  background: var(--card-bg);
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow: var(--shadow);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+thead {
+  background: var(--bg-color);
+}
+
+th {
+  padding: 18px;
+
+  text-align: left;
+
+  color: var(--text-primary);
+
+  font-size: 14px;
+}
+
+td {
+  padding: 18px;
+
+  border-top:
+    1px solid var(--border-color);
+
+  color: var(--text-secondary);
+}
+
+th:last-child,
+td:last-child 
+{
+  text-align: center;
+}
+
+tr {
+  transition: 0.2s ease;
+}
+
+tbody tr:hover {
+  background: rgba(79,70,229,0.03);
+}
+
+.studentInfo {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #4F46E5,
+    #4338CA
+  );
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-weight: 700;
+}
+
+.stage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 110px;
+
+  padding: 8px 14px;
+
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  background: rgba(79,70,229,0.1);
+
+  color: #6b38ca;
+}
+
+.manageBtn {
+  border: none;
+  
+  background:
+    linear-gradient(
+      135deg,
+      #250689,
+      #542fb9
+    );
+
+  color: white;
+  min-width: 150px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  box-shadow:
+    0 8px 20px rgba(79,70,229,0.25);
+}
+
+.manageBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 24px rgba(79,70,229,0.35);
+}
+
+.manageBtn:active {
+  transform: scale(0.98);
+}
+
+.studentInfo strong {
+  display: block;
+  color: var(--text-primary);
+}
+
+.studentInfo p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+
+  .topSection {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 18px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters select {
+    width: 100%;
+  }
+
+}

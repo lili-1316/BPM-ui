@@ -1,0 +1,148 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  color: #273B80;
+}
+
+.header p {
+  color: gray;
+}
+
+.addBtn {
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+  gap: 20px;
+}
+
+.statCard {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+}
+
+.statCard svg {
+  color: #3A4FA3;
+}
+
+.statCard h2 {
+  margin: 0;
+  color: #273B80;
+}
+
+.statCard p {
+  margin-top: 6px;
+  color: gray;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+  gap: 20px;
+}
+
+.universityCard {
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+
+  transition: 0.3s ease;
+}
+
+.universityCard:hover {
+  transform: translateY(-5px);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoBox {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background:
+    linear-gradient(
+      135deg,
+      #4257B2,
+      #5B6ED6
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+}
+
+.rank {
+  background: rgba(58,79,163,0.1);
+  color: #3A4FA3;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.universityCard h2 {
+  margin-top: 22px;
+  margin-bottom: 8px;
+  color: #273B80;
+}
+
+.universityCard p {
+  color: gray;
+}
+
+.intakeBox {
+  margin-top: 20px;
+  background: #F5F7FB;
+  padding: 14px;
+  border-radius: 14px;
+  color: #555;
+}
+
+.universityCard button {
+  width: 100%;
+  margin-top: 20px;
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}

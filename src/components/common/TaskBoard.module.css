@@ -1,0 +1,78 @@
+.board {
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  margin: 0;
+  color: #273B80;
+}
+
+.header button {
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.taskList {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.taskCard {
+  background: #F5F7FB;
+  padding: 18px;
+  border-radius: 18px;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topRow h3 {
+  margin: 0;
+  color: #273B80;
+}
+
+.taskCard p {
+  margin-top: 10px;
+  color: gray;
+}
+
+.priority {
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.high {
+  background: rgba(239,68,68,0.12);
+  color: #EF4444;
+}
+
+.medium {
+  background: rgba(240,147,50,0.12);
+  color: #F09332;
+}
+
+.low {
+  background: rgba(44,182,125,0.12);
+  color: #2CB67D;
+}

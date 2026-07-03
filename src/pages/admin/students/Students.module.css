@@ -1,0 +1,136 @@
+.studentsPage {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  color: #273b80;
+  font-size: 30px;
+}
+
+.pageHeader p {
+  margin-top: 8px;
+  color: gray;
+}
+
+.addButton {
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.addButton:hover {
+  background: #273b80;
+}
+
+.tableContainer {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.tableContainer table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableContainer th {
+  background: #f5f7fb;
+  text-align: left;
+  padding: 18px;
+  color: #273b80;
+}
+
+.tableContainer td {
+  padding: 18px;
+  border-top: 1px solid #f1f1f1;
+}
+
+.statusBadge {
+  background: rgba(58,79,163,0.1);
+  color: #3A4FA3;
+  padding: 8px 12px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.viewBtn {
+  background: #7B4D9E;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.searchInput {
+  flex: 1;
+  height: 48px;
+  border: none;
+  border-radius: 14px;
+  padding: 0 18px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.filterSelect {
+  width: 220px;
+  border: none;
+  border-radius: 14px;
+  padding: 0 16px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.modalContent h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #273B80;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.formGrid input,
+.formGrid select {
+  height: 50px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.submitBtn {
+  margin-top: 30px;
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}

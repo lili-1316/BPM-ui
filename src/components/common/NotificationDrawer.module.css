@@ -1,0 +1,49 @@
+.drawer {
+  position: fixed;
+  right: -400px;
+  top: 0;
+  width: 380px;
+  height: 100vh;
+  background: white;
+  z-index: 999;
+  box-shadow: -4px 0 14px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.open {
+  right: 0;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topBar h2 {
+  margin: 0;
+  color: #273B80;
+}
+
+.topBar button {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.notificationList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notificationCard {
+  background: #F5F7FB;
+  padding: 18px;
+  border-radius: 16px;
+  color: #444;
+}

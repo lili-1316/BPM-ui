@@ -1,0 +1,90 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #273B80;
+}
+
+.header p {
+  color: gray;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+  gap: 20px;
+}
+
+.tableContainer {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+}
+
+.tableTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+
+.tableTop h2 {
+  margin: 0;
+  color: #273B80;
+}
+
+.tableTop button {
+  background: #3A4FA3;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.tableContainer table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableContainer th {
+  background: #F5F7FB;
+  text-align: left;
+  padding: 18px;
+  color: #273B80;
+}
+
+.tableContainer td {
+  padding: 18px;
+  border-top: 1px solid #EEE;
+}
+
+.badge {
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.paid {
+  background: rgba(44,182,125,0.12);
+  color: #2CB67D;
+}
+
+.pending {
+  background: rgba(240,147,50,0.12);
+  color: #F09332;
+}
+
+.partial {
+  background: rgba(58,79,163,0.12);
+  color: #3A4FA3;
+}

@@ -1,0 +1,134 @@
+.navbar {
+  height: 80px;
+
+  background: var(--card-bg);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 25px;
+
+  box-shadow: var(--shadow);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 500;
+}
+
+.searchBox {
+  width: 320px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 0 14px;
+
+  height: 48px;
+
+  border-radius: 14px;
+
+  background: var(--bg-color);
+
+  border: 1px solid var(--border-color);
+
+  cursor: pointer;
+}
+
+.searchBox input {
+  width: 100%;
+
+  border: none;
+
+  background: transparent;
+
+  color: var(--text-primary);
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+
+  position: relative;
+}
+
+.notification {
+  width: 45px;
+  height: 45px;
+
+  border-radius: 14px;
+
+  background: var(--bg-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.notification svg {
+  color: var(--text-primary);
+}
+
+.profileWrapper {
+  position: relative;
+}
+
+.profileWrapper {
+  position: relative;
+
+  min-width: 180px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  cursor: pointer;
+}
+
+.profile img {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 14px;
+}
+
+.profile h4 {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: 14px;
+}
+
+.profile p {
+  margin-top: 3px;
+
+  color: var(--text-secondary);
+
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+
+  .searchBox {
+    display: none;
+  }
+
+  .profile div {
+    display: none;
+  }
+
+}

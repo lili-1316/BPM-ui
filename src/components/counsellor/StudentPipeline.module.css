@@ -1,0 +1,182 @@
+.pipelineWrapper {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  overflow: visible;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+}
+
+.header h2 {
+  color: var(--text-primary);
+
+  font-size: 28px;
+}
+
+.header p {
+  margin-top: 6px;
+
+  color: var(--text-secondary);
+}
+
+.header button {
+  border: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563EB,
+      #1D4ED8
+    );
+
+  color: white;
+
+  padding: 14px 22px;
+
+  border-radius: 16px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 10px 25px rgba(37,99,235,0.25);
+}
+
+.pipelineBoard {
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(240px, 1fr));
+
+  gap: 20px;
+
+
+  overflow-y: visible;
+
+  position: relative;
+}
+
+.column {
+  background: var(--card-bg);
+
+  border-radius: 24px;
+
+  padding: 18px;
+
+  min-height: 420px;
+
+  box-shadow: var(--shadow);
+}
+
+.columnHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.columnHeader h3 {
+  color: var(--text-primary);
+
+  font-size: 17px;
+}
+
+.columnHeader span {
+  width: 28px;
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: var(--bg-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: var(--text-primary);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.studentCard {
+  background: var(--bg-color);
+
+  border-radius: 18px;
+
+  padding: 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.studentCard:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.08);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563EB,
+      #1D4ED8
+    );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+}
+
+.studentCard h4 {
+  color: var(--text-primary);
+
+  font-size: 15px;
+}
+
+.studentCard p {
+  margin-top: 4px;
+
+  color: var(--text-secondary);
+
+  font-size: 13px;
+}
+
+@media (max-width: 1200px) {
+
+  .pipelineBoard {
+    width: 1200px;
+  }
+
+}
