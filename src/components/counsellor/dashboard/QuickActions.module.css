@@ -1,0 +1,129 @@
+.card{
+
+    background:var(--card-bg);
+
+    border-radius:24px;
+
+    padding:28px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.card h2{
+
+    margin-bottom:24px;
+
+    color:var(--text-primary);
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+.action{
+
+    border-radius:18px;
+
+    padding:22px;
+
+    cursor:pointer;
+
+    color:white;
+
+    transition:.3s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.action:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 24px rgba(0,0,0,.15);
+
+}
+
+.icon{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.action p{
+
+    font-weight:600;
+
+    line-height:1.4;
+
+}
+
+.purple{
+
+    background:linear-gradient(135deg,#6D28D9,#4F46E5);
+
+}
+
+.blue{
+
+    background:linear-gradient(135deg,#2563EB,#38BDF8);
+
+}
+
+.green{
+
+    background:linear-gradient(135deg,#059669,#10B981);
+
+}
+
+.orange{
+
+    background:linear-gradient(135deg,#F97316,#FB923C);
+
+}
+
+.pink{
+
+    background:linear-gradient(135deg,#DB2777,#EC4899);
+
+}
+
+.red{
+
+    background:linear-gradient(135deg,#DC2626,#EF4444);
+
+}
+
+@media(max-width:768px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

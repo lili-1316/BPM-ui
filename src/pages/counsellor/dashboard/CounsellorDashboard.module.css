@@ -94,7 +94,6 @@
     gap:24px;
 
 }
-
 .followCard,
 .actionCard{
 
@@ -248,7 +247,9 @@
 @media(max-width:992px){
 
 .bottomGrid{
-grid-template-columns:1fr;
+
+    grid-template-columns:1fr;
+
 }
 
 }

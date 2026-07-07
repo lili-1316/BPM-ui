@@ -1,8 +1,19 @@
 import MainLayout from '../../../layouts/MainLayout';
 import styles from './CounsellorDashboard.module.css';
-import DashboardHeader from "../../../components/counsellor/DashboardHeader";
-import DashboardStats from "../../../components/counsellor/DashboardStats";
-import TodayFollowups from "../../../components/counsellor/TodayFollowups";
+import DashboardHeader from '../../../components/counsellor/dashboard/DashboardHeader';
+import DashboardStats from '../../../components/counsellor/dashboard/DashboardStats';
+import DashboardCharts from '../../../components/counsellor/dashboard/DashboardCharts';
+import StudentPipeline from '../../../components/counsellor/dashboard/StudentPipeline';
+import TodayFollowups from '../../../components/counsellor/dashboard/TodayFollowups';
+import UpcomingDeadlines from '../../../components/counsellor/dashboard/UpcomingDeadlines';
+import QuickActions from '../../../components/counsellor/dashboard/QuickActions';
+import RecentActivities from '../../../components/counsellor/dashboard/RecentActivities';
+import FollowUpList from '../../../components/counsellor/dashboard/FollowUpList';
+import StudentSearch from '../../../components/counsellor/students/StudentSearch';
+import StudentFilters from '../../../components/counsellor/students/StudentFilters';
+import StudentTable from '../../../components/counsellor/students/StudentTable';
+import StudentPagination from '../../../components/counsellor/students/StudentPagination';
+import StudentDetailsDrawer from '../../../components/counsellor/students/StudentDetailsDrawer';
 
 import {
   Users,
@@ -15,51 +26,7 @@ import {
   BarChart3
 } from 'lucide-react';
 
-import DashboardCharts from '../../../components/counsellor/DashboardCharts';
-
-const stats = [
-  {
-    title: 'Assigned Students',
-    value: 48,
-    icon: <Users size={28} />
-  },
-  {
-    title: 'Pending Follow-ups',
-    value: 13,
-    icon: <Clock3 size={28} />
-  },
-  {
-    title: 'Applications',
-    value: 21,
-    icon: <FileText size={28} />
-  },
-  {
-    title: 'Offer Letters',
-    value: 9,
-    icon: <CheckCircle2 size={28} />
-  }
-];
-
-const followUps = [
-  {
-    id: 1,
-    student: 'Aarav Sharma',
-    task: 'IELTS Discussion',
-    time: '10:00 AM'
-  },
-  {
-    id: 2,
-    student: 'Emma Watson',
-    task: 'Collect Passport',
-    time: '12:30 PM'
-  },
-  {
-    id: 3,
-    student: 'Sophia Lee',
-    task: 'University Discussion',
-    time: '03:00 PM'
-  }
-];
+import DashboardCharts from '../../../components/counsellor/dashboard/DashboardCharts';
 
 const CounsellorDashboard = () => {
 
@@ -81,112 +48,25 @@ const CounsellorDashboard = () => {
 
         <DashboardCharts />
 
-        {/* Performance Overview */}
+        {/* STUDENT PIPELINE */}
 
-        <div className={styles.performanceGrid}>
-
-          <div className={styles.performanceCard}>
-
-            <h3>Monthly Progress</h3>
-
-            <div className={styles.progressCircle}>
-              72%
-            </div>
-
-            <p>
-              Students moved to next stage
-            </p>
-
-          </div>
-
-          <div className={styles.performanceCard}>
-
-            <h3>Student Conversion</h3>
-
-            <div className={styles.progressBar}>
-
-              <div
-                className={styles.progressFill}
-                style={{ width: '68%' }}
-              ></div>
-
-            </div>
-
-            <span>68% Success Rate</span>
-
-          </div>
-
-          <div className={styles.performanceCard}>
-
-            <h3>Upcoming Deadlines</h3>
-
-            <div className={styles.deadlineItem}>
-              🇨🇦 Canada Intake
-              <span>3 Days</span>
-            </div>
-
-            <div className={styles.deadlineItem}>
-              🇦🇺 Australia Intake
-              <span>7 Days</span>
-            </div>
-
-            <div className={styles.deadlineItem}>
-              🇬🇧 UK Applications
-              <span>12 Days</span>
-            </div>
-
-          </div>
-
-        </div>
+          <StudentPipeline />
 
         {/* BOTTOM */}
 
         <div className={styles.bottomGrid}>
 
+          <FollowUpList />
 
-          {/* FOLLOWUPS */}
+          <UpcomingDeadlines />
 
-          <TodayFollowups />
+         </div>
 
-          {/* QUICK ACTIONS */}
+        <div className={styles.bottomGrid}>
 
-          <div className={styles.actionCard}>
+          <RecentActivities />
 
-            <h2>Quick Actions</h2>
-
-            <button>
-
-              <Plus size={18}/>
-
-              Add Student Note
-
-            </button>
-
-            <button>
-
-              <CalendarClock size={18}/>
-
-              Schedule Follow-up
-
-            </button>
-
-            <button>
-
-              <FilePlus size={18}/>
-
-              Create Application
-
-            </button>
-
-            <button>
-
-              <BarChart3 size={18}/>
-
-              View Reports
-
-            </button>
-
-          </div>
+          <QuickActions />
 
         </div>
 

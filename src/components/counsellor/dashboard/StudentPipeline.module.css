@@ -1,0 +1,111 @@
+.card{
+
+    background:var(--card-bg);
+
+    border-radius:24px;
+
+    padding:28px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.card h2{
+
+    margin-bottom:28px;
+
+    color:var(--text-primary);
+
+}
+
+.pipeline{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+}
+
+.stage{
+
+    flex:1;
+
+    min-width:120px;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.circle{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.stage h4{
+
+    margin-top:16px;
+
+    color:var(--text-primary);
+
+}
+
+.line{
+
+    position:absolute;
+
+    top:34px;
+
+    left:75%;
+
+    width:60%;
+
+    height:4px;
+
+    background:#D9E2F2;
+
+}
+
+@media(max-width:992px){
+
+.pipeline{
+
+flex-direction:column;
+
+}
+
+.line{
+
+display:none;
+
+}
+
+}
