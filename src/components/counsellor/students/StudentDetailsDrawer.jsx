@@ -1,28 +1,23 @@
-import styles from './StudentDetailsDrawer.module.css';
-
 import {
   X,
-  Mail,
   Phone,
+  Mail,
   Globe,
   GraduationCap,
-  FileText,
-} from 'lucide-react';
+  Calendar,
+  MessageSquare
+} from "lucide-react";
 
-const StudentDetailsDrawer = ({
-  isOpen,
-  onClose,
-  student,
-}) => {
+import styles from "./StudentDetailsDrawer.module.css";
 
-  if (!isOpen || !student) {
-    return null;
-  }
+const StudentDetailsDrawer = ({ open, onClose, student }) => {
+
+  if (!open || !student) return null;
 
   return (
 
     <>
-    
+
       <div
         className={styles.overlay}
         onClick={onClose}
@@ -32,92 +27,86 @@ const StudentDetailsDrawer = ({
 
         <div className={styles.header}>
 
-          <div>
+          <h2>Student Details</h2>
 
-            <h2>{student.name}</h2>
-
-            <p>Student Profile</p>
-
-          </div>
-
-          <button
-            className={styles.closeBtn}
-            onClick={onClose}
-          >
-            <X size={20} />
+          <button onClick={onClose}>
+            <X size={22}/>
           </button>
 
         </div>
 
-        <div className={styles.profileCard}>
+        <div className={styles.profile}>
 
           <div className={styles.avatar}>
-            {student.name[0]}
+            {student.name.charAt(0)}
           </div>
 
-          <div>
+          <h3>{student.name}</h3>
 
-            <h3>{student.name}</h3>
-
-            <span>{student.country}</span>
-
-          </div>
+          <span>{student.id}</span>
 
         </div>
 
         <div className={styles.section}>
 
-          <h4>Contact Information</h4>
+          <div className={styles.item}>
+            <Phone size={18}/>
+            +91 9876543210
+          </div>
 
-          <div className={styles.infoGrid}>
+          <div className={styles.item}>
+            <Mail size={18}/>
+            student@email.com
+          </div>
 
-            <div className={styles.infoItem}>
-              <Mail size={18} />
-              <span>
-                student@email.com
-              </span>
-            </div>
+          <div className={styles.item}>
+            <Globe size={18}/>
+            {student.country}
+          </div>
 
-            <div className={styles.infoItem}>
-              <Phone size={18} />
-              <span>
-                +91 9876543210
-              </span>
-            </div>
+          <div className={styles.item}>
+            <GraduationCap size={18}/>
+            {student.university}
+          </div>
 
+          <div className={styles.item}>
+            <Calendar size={18}/>
+            {student.intake}
           </div>
 
         </div>
 
-        <div className={styles.section}>
+        <div className={styles.notes}>
 
-          <h4>Study Preferences</h4>
+          <h4>Latest Note</h4>
 
-          <div className={styles.tags}>
+          <p>
+            Student has submitted IELTS score.
+            Waiting for university response.
+          </p>
 
-            <div className={styles.tag}>
-              <Globe size={16} />
-              Canada
-            </div>
+        </div>
 
-            <div className={styles.tag}>
-              <GraduationCap size={16} />
-              Sep 2027
-            </div>
+        <div className={styles.actions}>
 
-            <div className={styles.tag}>
-              <FileText size={16} />
-              IELTS: 7.0
-            </div>
+          <button>
+            <Phone size={18}/>
+            Call
+          </button>
 
-          </div>
+          <button>
+            <MessageSquare size={18}/>
+            WhatsApp
+          </button>
 
         </div>
 
       </div>
 
     </>
+
   );
+
 };
 
 export default StudentDetailsDrawer;

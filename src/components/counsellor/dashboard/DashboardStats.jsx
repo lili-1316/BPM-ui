@@ -43,32 +43,26 @@ const DashboardStats = () => {
 
       {stats.map((item,index)=>(
 
-        <div
-          key={index}
-          className={styles.card}
-        >
+        <div className={styles.card}>
 
-          <div className={styles.top}>
+        <div className={styles.top}>
 
             <div className={styles.icon}>
-              {item.icon}
+                {item.icon}
+            </div>
+
+            <div className={styles.content}>
+                <h2>{item.value}</h2>
+                <p>{item.title}</p>
             </div>
 
             <div className={styles.growth}>
-
-              <TrendingUp size={15}/>
-
-              {item.growth}
-
+                +12%
             </div>
 
-          </div>
-
-          <h2>{item.value}</h2>
-
-          <p>{item.title}</p>
-
         </div>
+
+    </div>
 
       ))}
 

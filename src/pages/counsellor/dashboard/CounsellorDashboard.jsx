@@ -9,10 +9,6 @@ import UpcomingDeadlines from '../../../components/counsellor/dashboard/Upcoming
 import QuickActions from '../../../components/counsellor/dashboard/QuickActions';
 import RecentActivities from '../../../components/counsellor/dashboard/RecentActivities';
 import FollowUpList from '../../../components/counsellor/dashboard/FollowUpList';
-import StudentSearch from '../../../components/counsellor/students/StudentSearch';
-import StudentFilters from '../../../components/counsellor/students/StudentFilters';
-import StudentTable from '../../../components/counsellor/students/StudentTable';
-import StudentPagination from '../../../components/counsellor/students/StudentPagination';
 import StudentDetailsDrawer from '../../../components/counsellor/students/StudentDetailsDrawer';
 
 import {
@@ -25,8 +21,6 @@ import {
   FilePlus,
   BarChart3
 } from 'lucide-react';
-
-import DashboardCharts from '../../../components/counsellor/dashboard/DashboardCharts';
 
 const CounsellorDashboard = () => {
 

@@ -1,0 +1,67 @@
+.searchBox{
+
+display:flex;
+
+align-items:center;
+
+gap:14px;
+
+height:70px;
+
+padding:0 24px;
+
+margin:0;
+
+background:white;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(39,59,128,.05);
+
+border:1px solid #EEF2FF;
+
+}
+
+.searchBox:hover{
+
+    box-shadow:0 10px 24px rgba(15,23,42,.06);
+
+}
+
+.searchBox:focus-within{
+
+    border-color:#315CF3;
+
+    box-shadow:0 0 0 4px rgba(49,92,243,.10);
+
+}
+
+.searchBox svg{
+
+    color:#94A3B8;
+
+    flex-shrink:0;
+
+}
+
+.searchBox input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:15px;
+
+    color:#1E293B;
+
+}
+
+.searchBox input::placeholder{
+
+    color:#94A3B8;
+
+}
