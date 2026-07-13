@@ -1,7 +1,6 @@
 import { UserCog } from "lucide-react";
 import styles from "./StudentTable.module.css";
-import { useState } from "react";
-import StudentDetailsDrawer from "./StudentDetailsDrawer";
+import { useNavigate } from "react-router-dom";
 
 const students = [
   {
@@ -39,8 +38,7 @@ const students = [
 ];
 
 const StudentTable = () => {
-
-    const [selectedStudent, setSelectedStudent] = useState(null);
+const navigate = useNavigate();
 
   return (
 
@@ -114,8 +112,11 @@ const StudentTable = () => {
               <td>
 
                 <button
-                className={styles.manageBtn}
-                onClick={() => setSelectedStudent(student)}>
+                    className={styles.manageBtn}
+                    onClick={() =>
+                        navigate(`/counsellor/students/profile/${student.id}`)
+                    }
+                >
 
                   <UserCog size={16} />
 
@@ -132,12 +133,6 @@ const StudentTable = () => {
         </tbody>
 
       </table>
-
-      <StudentDetailsDrawer
-        open={!!selectedStudent}
-        student={selectedStudent}
-        onClose={() => setSelectedStudent(null)}
-    />
 
     </div>
 

@@ -8,18 +8,33 @@ import { NavLink } from 'react-router-dom';
 
 import { useState } from 'react';
 
-const Sidebar = ({ role }) => {
+const Sidebar = ({
+  role,
+  mobileOpen,
+  closeSidebar,
+}) => {
 
-  const [collapsed, setCollapsed] =
-    useState(false);
+  const [collapsed, setCollapsed] = useState(false);
 
   const menuItems = roleMenus[role];
 
   return (
+    
+
+     <>
+
+        {mobileOpen && (
+          <div
+            className={styles.overlay}
+            onClick={closeSidebar}
+          />
+        )}
+
     <div
-      className={`${styles.sidebar} ${
-        collapsed ? styles.collapsed : ''
-      }`}
+      className={`${styles.sidebar}
+      ${collapsed ? styles.collapsed : ""}
+      ${mobileOpen ? styles.open : ""}
+      `}
     >
 
       <div className={styles.topSection}>
@@ -36,9 +51,7 @@ const Sidebar = ({ role }) => {
 
         <button
           className={styles.collapseBtn}
-          onClick={() =>
-            setCollapsed(!collapsed)
-          }
+          onClick={() => setCollapsed(!collapsed)}
         >
           <Menu size={20} />
         </button>
@@ -53,9 +66,10 @@ const Sidebar = ({ role }) => {
 
           return (
 
-            <NavLink
+            <NavLink  
               key={index}
               to={item.path}
+              onClick={closeSidebar}
               className={({ isActive }) =>
                 `${styles.menuItem} ${
                   isActive
@@ -79,8 +93,11 @@ const Sidebar = ({ role }) => {
 
       </div>
 
-    </div>
-  );
+       </div>
+
+      </>
+
+    );
 };
 
 export default Sidebar;

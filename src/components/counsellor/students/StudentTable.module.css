@@ -4,7 +4,7 @@
 
     border-radius:24px;
 
-    overflow:hidden;
+    overflow-x:auto;
 
     box-shadow:0 12px 30px rgba(39,59,128,.06);
 
@@ -17,6 +17,7 @@
     border-collapse:separate;
 
     border-spacing:0;
+    min-width:900px;
 
 }
 

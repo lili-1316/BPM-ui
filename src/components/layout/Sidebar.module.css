@@ -163,28 +163,48 @@
   gap: 20px;
 }
 
-@media (max-width: 768px) {
+.overlay{
 
-  .sidebar {
-    width: 90px;
-    padding: 14px;
-  }
+position:fixed;
 
-  .collapsed {
-    width: 90px;
-  }
+inset:0;
 
-  .logo {
-    width: 42px;
-  }
+background:rgba(0,0,0,.35);
 
-  .menuItem {
-    justify-content: center;
-    padding: 18px 0;
-  }
+z-index:998;
 
-  .menuItem span:last-child {
-    display: none;
-  }
+}
+
+@media (max-width:768px){
+
+.sidebar{
+
+    width:280px;
+
+    transform:translateX(-100%);
+
+    transition:.3s ease;
+
+    z-index:999;
+
+}
+
+.open{
+
+    transform:translateX(0);
+
+}
+
+.collapsed{
+
+    width:280px;
+
+}
+
+.collapseBtn{
+
+    display:none;
+
+}
 
 }

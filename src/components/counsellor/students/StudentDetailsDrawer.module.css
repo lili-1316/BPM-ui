@@ -18,13 +18,15 @@ right:0;
 
 top:0;
 
-width:430px;
+width:85%;
+
+max-width:1400px;
 
 height:100vh;
 
 background:white;
 
-padding:30px;
+padding:40px;
 
 box-shadow:-15px 0 40px rgba(0,0,0,.15);
 
@@ -197,5 +199,87 @@ align-items:center;
 justify-content:center;
 
 gap:8px;
+
+}
+
+.tabs{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:30px;
+
+overflow-x:auto;
+
+padding-bottom:5px;
+
+}
+
+.tabs button{
+
+padding:10px 18px;
+
+border:none;
+
+background:#F1F5F9;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-weight:600;
+
+white-space:nowrap;
+
+transition:.25s;
+
+}
+
+.activeTab{
+
+background:#315CF3 !important;
+
+color:white;
+
+}
+
+.closeBtn{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+width:42px;
+
+height:42px;
+
+border:none;
+
+border-radius:50%;
+
+background:#F8FAFC;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+transition:.25s;
+
+}
+
+.closeBtn:hover{
+
+background:#315CF3;
+
+color:white;
 
 }

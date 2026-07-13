@@ -1,0 +1,21 @@
+.workspace{
+
+display:flex;
+
+flex-direction:column;
+
+gap:28px;
+
+}
+
+.content{
+
+background:white;
+
+border-radius:22px;
+
+padding:30px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+
+}

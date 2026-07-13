@@ -5,6 +5,7 @@ import styles from './Navbar.module.css';
 import {
   Bell,
   Search,
+  Menu,
 } from 'lucide-react';
 
 import { useState } from 'react';
@@ -12,7 +13,7 @@ import { useState } from 'react';
 import NotificationDrawer from
   '../common/NotificationDrawer';
 
-const Navbar = () => {
+const Navbar = ({ toggleSidebar }) => {
 
   const [openDrawer, setOpenDrawer] = useState(false);
 
@@ -22,7 +23,12 @@ const Navbar = () => {
   return (
     <>
       <div className={styles.navbar}>
-
+        <button
+          className={styles.mobileMenu}
+          onClick={toggleSidebar}
+        >
+          <Menu size={22} />
+        </button>
         <div
           className={styles.searchBox}
           onClick={() => setOpenSearch(true)}

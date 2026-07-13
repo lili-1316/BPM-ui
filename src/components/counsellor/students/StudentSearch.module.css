@@ -65,3 +65,13 @@ border:1px solid #EEF2FF;
     color:#94A3B8;
 
 }
+
+@media(max-width:768px){
+
+.search{
+
+width:100%;
+
+}
+
+}

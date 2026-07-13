@@ -15,3 +15,42 @@
   background: #F5F7FB;
   min-height: calc(100vh - 72px);
 }
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width: 1024px) {
+
+  .mainSection {
+    margin-left: 90px;
+    width: calc(100% - 90px);
+  }
+
+  .pageContent {
+    padding: 24px;
+  }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+.mainSection{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+.pageContent{
+
+    padding:20px;
+
+}
+
+}
